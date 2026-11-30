@@ -1,0 +1,39 @@
+
+#include <stdio.h>
+#include <string.h>
+
+enum Operation {
+    ADD,
+    SUBTRACT,
+    MULTIPLY
+};
+
+int main() {
+    char choice[20];
+    int a, b;
+
+    printf("Enter operation and two numbers: ");
+    scanf("%19s %d %d", choice, &a, &b);
+
+    switch (strcmp(choice, "ADD") == 0 ? ADD :
+            strcmp(choice, "SUBTRACT") == 0 ? SUBTRACT :
+            strcmp(choice, "MULTIPLY") == 0 ? MULTIPLY : -1) {
+
+        case ADD:
+            printf("%d\n", a + b);
+            break;
+
+        case SUBTRACT:
+            printf("%d\n", a - b);
+            break;
+
+        case MULTIPLY:
+            printf("%d\n", a * b);
+            break;
+
+        default:
+            printf("Invalid operation\n");
+    }
+
+    return 0;
+}
