@@ -1,0 +1,31 @@
+
+#include <stdio.h>
+
+// Declare enum
+enum Gender {
+    MALE,
+    FEMALE
+};
+
+// Declare structure
+struct Person {
+    enum Gender gender;
+};
+
+int main() {
+    struct Person p;
+
+    // Assign gender
+    p.gender = MALE;
+
+    // Display gender
+    if (p.gender == MALE) {
+        printf("Male");
+    }
+    else if (p.gender == FEMALE) {
+        printf("Female");
+    }
+
+    return 0;
+}
+
