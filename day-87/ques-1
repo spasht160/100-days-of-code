@@ -1,0 +1,38 @@
+
+#include <stdio.h>
+#include <string.h>
+
+enum Role {
+    ADMIN,
+    USER,
+    GUEST
+};
+
+int main() {
+    char choice[20];
+
+    printf("Enter user role: ");
+    scanf("%19s", choice);
+
+    switch (strcmp(choice, "ADMIN") == 0 ? ADMIN :
+            strcmp(choice, "USER") == 0 ? USER :
+            strcmp(choice, "GUEST") == 0 ? GUEST : -1) {
+
+        case ADMIN:
+            printf("Welcome Admin!");
+            break;
+
+        case USER:
+            printf("Welcome User!");
+            break;
+
+        case GUEST:
+            printf("Welcome Guest!");
+            break;
+
+        default:
+            printf("Invalid Role!");
+    }
+
+    return 0;
+}
